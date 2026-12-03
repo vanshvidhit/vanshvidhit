@@ -75,251 +75,251 @@
 </defs>
 <rect x="0" y="0" width="120" height="25" fill="transparent"/>
 <g opacity="0">
-<animate attributeName="opacity" id="line0" begin="500ms;line2.end" values="1;1;0" dur="6640ms" keyTimes="0;0.849;1"/>
-<animateTransform attributeName="transform" begin="line0.begin" type="translate" values="0 0;0 0;0 -13" dur="6640ms" keyTimes="0;0.849;1"/>
+<animate attributeName="opacity" id="line0" begin="500ms;line2.end" values="1;1;0" dur="6130ms" keyTimes="0;0.837;1"/>
+<animateTransform attributeName="transform" begin="line0.begin" type="translate" values="0 0;0 0;0 -13" dur="6130ms" keyTimes="0;0.837;1"/>
 <g>
-<animateTransform attributeName="transform" begin="line0.begin" type="translate" values="0 0;0 0;0.333 0.6;0 0;0 0;0.333 0.6;0 0;0 0;-0.333 1.2;0 0;0 0;0.333 1.2;0 0;0 0;-0.333 0.6;0 0;0 0;0.333 1.2;0 0;0 0;-0.333 0.6;0 0;0 0;0.667 0.6;0 0;0 0;-0.667 1.2;0 0;0 0;0 0.8;0 0;0 0;-0.333 1;0 0;0 0;0 1;0 0;0 0;0.333 1;0 0;0 0;-1.2 1.4;0 0;0 0" dur="6640ms" keyTimes="0;0;0;0.015;0.042;0.042;0.057;0.092;0.092;0.107;0.142;0.142;0.157;0.227;0.227;0.242;0.303;0.303;0.318;0.34;0.34;0.355;0.386;0.386;0.401;0.425;0.425;0.44;0.527;0.527;0.542;0.578;0.578;0.593;0.616;0.616;0.631;0.673;0.673;0.688;0.774;0.774;0.789;1"/>
+<animateTransform attributeName="transform" begin="line0.begin" type="translate" values="0 0;0 0;0.667 0.8;0 0;0 0;-0.667 1.2;0 0;0 0;-0.333 0.8;0 0;0 0;0 0.8;0 0;0 0;0.333 1.2;0 0;0 0;0 0.8;0 0;0 0;-0.333 0.8;0 0;0 0;0.667 0.6;0 0;0 0;0 1.2;0 0;0 0;-0.333 1.2;0 0;0 0;0 1;0 0;0 0;0 1;0 0;0 0;0.333 0.6;0 0;0 0;-1.2 1.4;0 0;0 0" dur="6130ms" keyTimes="0;0;0;0.016;0.034;0.034;0.051;0.08;0.08;0.096;0.116;0.116;0.132;0.204;0.204;0.22;0.302;0.302;0.318;0.352;0.352;0.369;0.398;0.398;0.414;0.452;0.452;0.468;0.546;0.546;0.563;0.595;0.595;0.612;0.641;0.641;0.657;0.674;0.674;0.69;0.755;0.755;0.772;1"/>
 <use href="#glyph79" x="6" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0;0;0.151;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0;0;0.151;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0;0;0.151;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0;0;0.163;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0;0;0.163;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0;0;0.163;1"/>
 </use>
 <use href="#glyph112" x="12" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.042;0.042;0.193;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.042;0.042;0.193;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.042;0.042;0.193;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.034;0.034;0.197;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.034;0.034;0.197;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.034;0.034;0.197;1"/>
 </use>
 <use href="#glyph101" x="18" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.092;0.092;0.242;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.092;0.092;0.242;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.092;0.092;0.242;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.08;0.08;0.243;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.08;0.08;0.243;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.08;0.08;0.243;1"/>
 </use>
 <use href="#glyph110" x="24" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.142;0.142;0.292;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.142;0.142;0.292;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.142;0.142;0.292;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.116;0.116;0.279;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.116;0.116;0.279;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.116;0.116;0.279;1"/>
 </use>
 <use href="#glyph32" x="30" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.227;0.227;0.378;1"/>
-<animate attributeName="opacity" begin="line0.begin" values="0;0;1;0;0" dur="6640ms" keyTimes="0;0.227;0.227;0.378;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.204;0.204;0.367;1"/>
+<animate attributeName="opacity" begin="line0.begin" values="0;0;1;0;0" dur="6130ms" keyTimes="0;0.204;0.204;0.367;1"/>
 </use>
 <use href="#glyph86" x="36" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.303;0.303;0.453;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.303;0.303;0.453;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.303;0.303;0.453;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.302;0.302;0.465;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.302;0.302;0.465;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.302;0.302;0.465;1"/>
 </use>
 <use href="#glyph101" x="42" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.34;0.34;0.491;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.34;0.34;0.491;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.34;0.34;0.491;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.352;0.352;0.515;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.352;0.352;0.515;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.352;0.352;0.515;1"/>
 </use>
 <use href="#glyph120" x="48" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.386;0.386;0.536;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.386;0.386;0.536;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.386;0.386;0.536;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.398;0.398;0.561;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.398;0.398;0.561;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.398;0.398;0.561;1"/>
 </use>
 <use href="#glyph97" x="54" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.425;0.425;0.575;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.425;0.425;0.575;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.425;0.425;0.575;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.452;0.452;0.615;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.452;0.452;0.615;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.452;0.452;0.615;1"/>
 </use>
 <use href="#glyph82" x="60" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.527;0.527;0.678;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.527;0.527;0.678;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.527;0.527;0.678;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.546;0.546;0.71;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.546;0.546;0.71;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.546;0.546;0.71;1"/>
 </use>
 <use href="#glyph101" x="66" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.578;0.578;0.729;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.578;0.578;0.729;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.578;0.578;0.729;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.595;0.595;0.759;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.595;0.595;0.759;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.595;0.595;0.759;1"/>
 </use>
 <use href="#glyph110" x="72" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.616;0.616;0.767;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.616;0.616;0.767;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.616;0.616;0.767;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.641;0.641;0.804;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.641;0.641;0.804;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.641;0.641;0.804;1"/>
 </use>
 <use href="#glyph116" x="78" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.673;0.673;0.824;1"/>
-<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.673;0.673;0.824;1"/>
-<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6640ms" keyTimes="0;0.673;0.673;0.824;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.674;0.674;0.837;1"/>
+<animate attributeName="stroke" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.674;0.674;0.837;1"/>
+<animate attributeName="stroke-width" begin="line0.begin" values="0;0;0.7;0;0" dur="6130ms" keyTimes="0;0.674;0.674;0.837;1"/>
 </use>
 <use href="#glyph10" x="84" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6640ms" keyTimes="0;0.774;0.774;0.925;1"/>
-<animate attributeName="opacity" begin="line0.begin" values="0;0;1;0;0" dur="6640ms" keyTimes="0;0.774;0.774;0.925;1"/>
+<animate attributeName="fill" begin="line0.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6130ms" keyTimes="0;0.755;0.755;0.918;1"/>
+<animate attributeName="opacity" begin="line0.begin" values="0;0;1;0;0" dur="6130ms" keyTimes="0;0.755;0.755;0.918;1"/>
 </use>
 </g>
 </g>
 <g opacity="0">
-<animate attributeName="opacity" id="line1" begin="line0.end" values="1;1;0" dur="7790ms" keyTimes="0;0.872;1"/>
-<animateTransform attributeName="transform" begin="line1.begin" type="translate" values="0 0;0 0;0 -13" dur="7790ms" keyTimes="0;0.872;1"/>
+<animate attributeName="opacity" id="line1" begin="line0.end" values="1;1;0" dur="7930ms" keyTimes="0;0.874;1"/>
+<animateTransform attributeName="transform" begin="line1.begin" type="translate" values="0 0;0 0;0 -13" dur="7930ms" keyTimes="0;0.874;1"/>
 <g>
-<animateTransform attributeName="transform" begin="line1.begin" type="translate" values="0 0;0 0;-0.333 0.8;0 0;0 0;0.333 0.6;0 0;0 0;0 0.8;0 0;0 0;0 1;0 0;0 0;-0.333 0.8;0 0;0 0;-0.333 0.6;0 0;0 0;0.333 1;0 0;0 0;-0.667 1.2;0 0;0 0;0.667 0.6;0 0;0 0;-0.333 1.2;0 0;0 0;0.333 0.6;0 0;0 0;0.667 0.6;0 0;0 0;0 0.8;0 0;0 0;-0.667 0.8;0 0;0 0;-0.667 1.2;0 0;0 0;0.333 1;0 0;0 0;-0.667 0.8;0 0;0 0;-1.2 1.4;0 0;0 0" dur="7790ms" keyTimes="0;0;0;0.013;0.049;0.049;0.062;0.094;0.094;0.107;0.122;0.122;0.135;0.159;0.159;0.172;0.202;0.202;0.214;0.272;0.272;0.285;0.349;0.349;0.362;0.376;0.376;0.389;0.406;0.406;0.418;0.443;0.443;0.456;0.52;0.52;0.533;0.602;0.602;0.615;0.638;0.638;0.651;0.665;0.665;0.678;0.698;0.698;0.711;0.728;0.728;0.741;0.807;0.807;0.82;1"/>
+<animateTransform attributeName="transform" begin="line1.begin" type="translate" values="0 0;0 0;-0.667 0.8;0 0;0 0;0.333 1.2;0 0;0 0;-0.667 1.2;0 0;0 0;-0.667 0.8;0 0;0 0;0.333 1.2;0 0;0 0;0.333 0.6;0 0;0 0;0.333 1;0 0;0 0;0.333 0.6;0 0;0 0;-0.333 0.8;0 0;0 0;-0.333 0.6;0 0;0 0;0.667 0.6;0 0;0 0;0.333 0.8;0 0;0 0;0 1.2;0 0;0 0;0 0.8;0 0;0 0;0 1.2;0 0;0 0;0.333 1;0 0;0 0;0.333 1;0 0;0 0;-1.2 1.4;0 0;0 0" dur="7930ms" keyTimes="0;0;0;0.013;0.045;0.045;0.058;0.083;0.083;0.096;0.127;0.127;0.14;0.168;0.168;0.18;0.204;0.204;0.217;0.28;0.28;0.293;0.364;0.364;0.377;0.391;0.391;0.404;0.421;0.421;0.434;0.446;0.446;0.459;0.512;0.512;0.525;0.593;0.593;0.605;0.636;0.636;0.648;0.663;0.663;0.676;0.697;0.697;0.71;0.728;0.728;0.74;0.811;0.811;0.823;1"/>
 <use href="#glyph68" x="6" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0;0;0.128;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0;0;0.128;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0;0;0.128;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0;0;0.126;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0;0;0.126;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0;0;0.126;1"/>
 </use>
 <use href="#glyph101" x="12" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.049;0.049;0.177;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.049;0.049;0.177;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.049;0.049;0.177;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.045;0.045;0.172;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.045;0.045;0.172;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.045;0.045;0.172;1"/>
 </use>
 <use href="#glyph112" x="18" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.094;0.094;0.222;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.094;0.094;0.222;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.094;0.094;0.222;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.083;0.083;0.209;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.083;0.083;0.209;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.083;0.083;0.209;1"/>
 </use>
 <use href="#glyph108" x="24" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.122;0.122;0.25;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.122;0.122;0.25;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.122;0.122;0.25;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.127;0.127;0.253;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.127;0.127;0.253;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.127;0.127;0.253;1"/>
 </use>
 <use href="#glyph111" x="30" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.159;0.159;0.288;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.159;0.159;0.288;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.159;0.159;0.288;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.168;0.168;0.294;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.168;0.168;0.294;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.168;0.168;0.294;1"/>
 </use>
 <use href="#glyph121" x="36" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.202;0.202;0.33;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.202;0.202;0.33;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.202;0.202;0.33;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.204;0.204;0.33;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.204;0.204;0.33;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.204;0.204;0.33;1"/>
 </use>
 <use href="#glyph32" x="42" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.272;0.272;0.401;1"/>
-<animate attributeName="opacity" begin="line1.begin" values="0;0;1;0;0" dur="7790ms" keyTimes="0;0.272;0.272;0.401;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.28;0.28;0.406;1"/>
+<animate attributeName="opacity" begin="line1.begin" values="0;0;1;0;0" dur="7930ms" keyTimes="0;0.28;0.28;0.406;1"/>
 </use>
 <use href="#glyph77" x="48" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.349;0.349;0.478;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.349;0.349;0.478;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.349;0.349;0.478;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.364;0.364;0.491;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.364;0.364;0.491;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.364;0.364;0.491;1"/>
 </use>
 <use href="#glyph69" x="54" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.376;0.376;0.504;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.376;0.376;0.504;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.376;0.376;0.504;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.391;0.391;0.517;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.391;0.391;0.517;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.391;0.391;0.517;1"/>
 </use>
 <use href="#glyph82" x="60" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.406;0.406;0.534;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.406;0.406;0.534;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.406;0.406;0.534;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.421;0.421;0.547;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.421;0.421;0.547;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.421;0.421;0.547;1"/>
 </use>
 <use href="#glyph78" x="66" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.443;0.443;0.571;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.443;0.443;0.571;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.443;0.443;0.571;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.446;0.446;0.573;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.446;0.446;0.573;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.446;0.446;0.573;1"/>
 </use>
 <use href="#glyph32" x="72" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.52;0.52;0.648;1"/>
-<animate attributeName="opacity" begin="line1.begin" values="0;0;1;0;0" dur="7790ms" keyTimes="0;0.52;0.52;0.648;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.512;0.512;0.638;1"/>
+<animate attributeName="opacity" begin="line1.begin" values="0;0;1;0;0" dur="7930ms" keyTimes="0;0.512;0.512;0.638;1"/>
 </use>
 <use href="#glyph115" x="78" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.602;0.602;0.73;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.602;0.602;0.73;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.602;0.602;0.73;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.593;0.593;0.719;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.593;0.593;0.719;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.593;0.593;0.719;1"/>
 </use>
 <use href="#glyph116" x="84" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.638;0.638;0.766;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.638;0.638;0.766;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.638;0.638;0.766;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.636;0.636;0.762;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.636;0.636;0.762;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.636;0.636;0.762;1"/>
 </use>
 <use href="#glyph97" x="90" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.665;0.665;0.793;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.665;0.665;0.793;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.665;0.665;0.793;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.663;0.663;0.789;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.663;0.663;0.789;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.663;0.663;0.789;1"/>
 </use>
 <use href="#glyph99" x="96" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.698;0.698;0.827;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.698;0.698;0.827;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.698;0.698;0.827;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.697;0.697;0.823;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.697;0.697;0.823;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.697;0.697;0.823;1"/>
 </use>
 <use href="#glyph107" x="102" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.728;0.728;0.856;1"/>
-<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.728;0.728;0.856;1"/>
-<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7790ms" keyTimes="0;0.728;0.728;0.856;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.728;0.728;0.854;1"/>
+<animate attributeName="stroke" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.728;0.728;0.854;1"/>
+<animate attributeName="stroke-width" begin="line1.begin" values="0;0;0.7;0;0" dur="7930ms" keyTimes="0;0.728;0.728;0.854;1"/>
 </use>
 <use href="#glyph10" x="108" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7790ms" keyTimes="0;0.807;0.807;0.936;1"/>
-<animate attributeName="opacity" begin="line1.begin" values="0;0;1;0;0" dur="7790ms" keyTimes="0;0.807;0.807;0.936;1"/>
+<animate attributeName="fill" begin="line1.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="7930ms" keyTimes="0;0.811;0.811;0.937;1"/>
+<animate attributeName="opacity" begin="line1.begin" values="0;0;1;0;0" dur="7930ms" keyTimes="0;0.811;0.811;0.937;1"/>
 </use>
 </g>
 </g>
 <g opacity="0">
-<animate attributeName="opacity" id="line2" begin="line1.end" values="1;1;0" dur="6670ms" keyTimes="0;0.85;1"/>
-<animateTransform attributeName="transform" begin="line2.begin" type="translate" values="0 0;0 0;0 -13" dur="6670ms" keyTimes="0;0.85;1"/>
+<animate attributeName="opacity" id="line2" begin="line1.end" values="1;1;0" dur="6490ms" keyTimes="0;0.846;1"/>
+<animateTransform attributeName="transform" begin="line2.begin" type="translate" values="0 0;0 0;0 -13" dur="6490ms" keyTimes="0;0.846;1"/>
 <g>
-<animateTransform attributeName="transform" begin="line2.begin" type="translate" values="0 0;0 0;0 0.6;0 0;0 0;0.333 1.2;0 0;0 0;0.333 0.6;0 0;0 0;0 0.8;0 0;0 0;-0.333 1.2;0 0;0 0;-0.333 1;0 0;0 0;0 1;0 0;0 0;0.333 1.2;0 0;0 0;0.333 1;0 0;0 0;0 0.8;0 0;0 0;-0.667 0.8;0 0;0 0;0 1;0 0;0 0;0 1;0 0;0 0;0 0.6;0 0;0 0;-1.2 1.4;0 0;0 0" dur="6670ms" keyTimes="0;0;0;0.015;0.036;0.036;0.051;0.07;0.07;0.085;0.111;0.111;0.126;0.166;0.166;0.181;0.214;0.214;0.229;0.259;0.259;0.274;0.36;0.36;0.375;0.438;0.438;0.453;0.469;0.469;0.484;0.508;0.508;0.523;0.567;0.567;0.582;0.613;0.613;0.628;0.673;0.673;0.688;0.775;0.775;0.79;1"/>
+<animateTransform attributeName="transform" begin="line2.begin" type="translate" values="0 0;0 0;-0.333 1;0 0;0 0;-0.333 0.6;0 0;0 0;0.667 1;0 0;0 0;0.667 1;0 0;0 0;0 1;0 0;0 0;0 1;0 0;0 0;0.333 1;0 0;0 0;0.333 0.8;0 0;0 0;0 0.8;0 0;0 0;0.667 1.2;0 0;0 0;0 1.2;0 0;0 0;0 0.6;0 0;0 0;0 0.8;0 0;0 0;-0.667 0.6;0 0;0 0;-1.2 1.4;0 0;0 0" dur="6490ms" keyTimes="0;0;0;0.015;0.037;0.037;0.052;0.086;0.086;0.102;0.136;0.136;0.151;0.185;0.185;0.2;0.22;0.22;0.236;0.277;0.277;0.293;0.373;0.373;0.388;0.453;0.453;0.468;0.51;0.51;0.525;0.545;0.545;0.561;0.582;0.582;0.598;0.618;0.618;0.633;0.675;0.675;0.69;0.769;0.769;0.784;1"/>
 <use href="#glyph83" x="6" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0;0;0.15;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0;0;0.15;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0;0;0.15;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0;0;0.154;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0;0;0.154;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0;0;0.154;1"/>
 </use>
 <use href="#glyph121" x="12" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.036;0.036;0.186;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.036;0.036;0.186;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.036;0.036;0.186;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.037;0.037;0.191;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.037;0.037;0.191;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.037;0.037;0.191;1"/>
 </use>
 <use href="#glyph115" x="18" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.07;0.07;0.22;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.07;0.07;0.22;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.07;0.07;0.22;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.086;0.086;0.24;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.086;0.086;0.24;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.086;0.086;0.24;1"/>
 </use>
 <use href="#glyph116" x="24" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.111;0.111;0.261;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.111;0.111;0.261;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.111;0.111;0.261;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.136;0.136;0.29;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.136;0.136;0.29;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.136;0.136;0.29;1"/>
 </use>
 <use href="#glyph101" x="30" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.166;0.166;0.316;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.166;0.166;0.316;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.166;0.166;0.316;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.185;0.185;0.339;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.185;0.185;0.339;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.185;0.185;0.339;1"/>
 </use>
 <use href="#glyph109" x="36" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.214;0.214;0.364;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.214;0.214;0.364;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.214;0.214;0.364;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.22;0.22;0.374;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.22;0.22;0.374;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.22;0.22;0.374;1"/>
 </use>
 <use href="#glyph115" x="42" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.259;0.259;0.409;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.259;0.259;0.409;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.259;0.259;0.409;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.277;0.277;0.431;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.277;0.277;0.431;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.277;0.277;0.431;1"/>
 </use>
 <use href="#glyph32" x="48" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.36;0.36;0.51;1"/>
-<animate attributeName="opacity" begin="line2.begin" values="0;0;1;0;0" dur="6670ms" keyTimes="0;0.36;0.36;0.51;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.373;0.373;0.527;1"/>
+<animate attributeName="opacity" begin="line2.begin" values="0;0;1;0;0" dur="6490ms" keyTimes="0;0.373;0.373;0.527;1"/>
 </use>
 <use href="#glyph111" x="54" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.438;0.438;0.588;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.438;0.438;0.588;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.438;0.438;0.588;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.453;0.453;0.607;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.453;0.453;0.607;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.453;0.453;0.607;1"/>
 </use>
 <use href="#glyph110" x="60" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.469;0.469;0.619;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.469;0.469;0.619;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.469;0.469;0.619;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.51;0.51;0.664;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.51;0.51;0.664;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.51;0.51;0.664;1"/>
 </use>
 <use href="#glyph108" x="66" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.508;0.508;0.658;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.508;0.508;0.658;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.508;0.508;0.658;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.545;0.545;0.7;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.545;0.545;0.7;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.545;0.545;0.7;1"/>
 </use>
 <use href="#glyph105" x="72" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.567;0.567;0.717;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.567;0.567;0.717;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.567;0.567;0.717;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.582;0.582;0.737;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.582;0.582;0.737;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.582;0.582;0.737;1"/>
 </use>
 <use href="#glyph110" x="78" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.613;0.613;0.763;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.613;0.613;0.763;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.613;0.613;0.763;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.618;0.618;0.772;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.618;0.618;0.772;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.618;0.618;0.772;1"/>
 </use>
 <use href="#glyph101" x="84" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.673;0.673;0.823;1"/>
-<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.673;0.673;0.823;1"/>
-<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6670ms" keyTimes="0;0.673;0.673;0.823;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.675;0.675;0.829;1"/>
+<animate attributeName="stroke" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.675;0.675;0.829;1"/>
+<animate attributeName="stroke-width" begin="line2.begin" values="0;0;0.7;0;0" dur="6490ms" keyTimes="0;0.675;0.675;0.829;1"/>
 </use>
 <use href="#glyph10" x="90" y="6" fill="#c9d1d9">
-<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6670ms" keyTimes="0;0.775;0.775;0.925;1"/>
-<animate attributeName="opacity" begin="line2.begin" values="0;0;1;0;0" dur="6670ms" keyTimes="0;0.775;0.775;0.925;1"/>
+<animate attributeName="fill" begin="line2.begin" values="transparent;transparent;#00f2fe;#c9d1d9;#c9d1d9" dur="6490ms" keyTimes="0;0.769;0.769;0.923;1"/>
+<animate attributeName="opacity" begin="line2.begin" values="0;0;1;0;0" dur="6490ms" keyTimes="0;0.769;0.769;0.923;1"/>
 </use>
 </g>
 </g>
